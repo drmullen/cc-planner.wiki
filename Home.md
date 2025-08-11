@@ -2,7 +2,7 @@
 
 **Smart COVID Protection Inventory Manager for the COVID-Conscious Community**
 
-Version 1.0.0 | Released October 10, 2025  
+Version 1.0.0 | Released August 10, 2025  
 Designed by Dr. Sean P. Mullen  
 Produced by Mind to Motion Studios, LLC  
 License: tooldrop.io - Free
